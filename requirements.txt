@@ -1,0 +1,22 @@
+# ============================================================
+# requirements.txt — Evolution of Music Data Analytics Project
+# ============================================================
+# These are the Python packages actually used in
+# Spotify_Analysis.ipynb (run on Google Colab).
+#
+# NOTE: google-colab is a Colab-built-in and cannot be
+# installed locally via pip. If running locally, replace
+# the file-upload cells with pd.read_csv("path/to/file.csv").
+#
+# os and zipfile are Python standard library modules —
+# they do NOT need to be installed.
+# ============================================================
+
+pandas>=1.5.0
+numpy>=1.23.0
+matplotlib>=3.6.0
+seaborn>=0.12.0
+
+# ---- JavaScript dependencies (NOT Python packages) ----
+# Plotly.js  2.27.0  — loaded via CDN in dashboard.html
+# PapaParse  5.x     — bundled as papaparse.min.js (local file)
